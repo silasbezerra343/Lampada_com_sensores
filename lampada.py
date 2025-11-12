@@ -1,4 +1,4 @@
-#Fazendo uma lampada com o senser de movimento e de luminosidade
+#Fazendo uma lampada com o sensor de movimento e de luminosidade
 
 luz = False
 s_movimento = int(input("Sensor de movimento (1 - movimento, 0 - sem movimento): "))
